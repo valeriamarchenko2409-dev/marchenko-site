@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Учебный модуль — ЕНГ и STEM</title>
+<meta name="claude:search" content="Учебный модуль с интерактивными материалами по естественнонаучной грамотности и STEM-подходу на уроках химии: кликабельная схема, ментальная карта STEM-проекта, шкала pH и глоссарий с поиском.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="s-flask" viewBox="0 0 64 64"><path d="M24 6h16M26 6v18L10 50a6 6 0 0 0 5 9h34a6 6 0 0 0 5-9L38 24V6" fill="#fff" stroke="#fff" stroke-width="9" stroke-linejoin="round"/><path d="M17 40h30l7 11a5 5 0 0 1-4 7H14a5 5 0 0 1-4-7z" fill="#d4252c"/><path d="M24 6h16M26 6v18L10 50a6 6 0 0 0 5 9h34a6 6 0 0 0 5-9L38 24V6" fill="none" stroke="#7a1027" stroke-width="3.5" stroke-linejoin="round"/><circle cx="28" cy="49" r="3" fill="#fff"/><circle cx="37" cy="45" r="2" fill="#fff"/></symbol>
+<symbol id="s-atom" viewBox="0 0 64 64"><circle cx="32" cy="32" r="29" fill="#fff"/><g fill="none" stroke="#7a1027" stroke-width="3"><ellipse cx="32" cy="32" rx="26" ry="10"/><ellipse cx="32" cy="32" rx="26" ry="10" transform="rotate(60 32 32)"/><ellipse cx="32" cy="32" rx="26" ry="10" transform="rotate(-60 32 32)"/></g><circle cx="32" cy="32" r="6" fill="#d4252c"/></symbol>
+<symbol id="s-drop" viewBox="0 0 64 64"><path d="M32 4C22 20 12 30 12 42a20 20 0 0 0 40 0C52 30 42 20 32 4z" fill="#fff" stroke="#fff" stroke-width="8" stroke-linejoin="round"/><path d="M32 4C22 20 12 30 12 42a20 20 0 0 0 40 0C52 30 42 20 32 4z" fill="#c9caf8" stroke="#7a1027" stroke-width="3"/><path d="M22 42a10 10 0 0 0 8 10" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/></symbol>
+<symbol id="s-hex" viewBox="0 0 64 64"><polygon points="32,3 58,18 58,46 32,61 6,46 6,18" fill="#fff"/><polygon points="32,9 53,21 53,43 32,55 11,43 11,21" fill="#f9cdd6" stroke="#7a1027" stroke-width="3.5"/><circle cx="32" cy="32" r="11" fill="none" stroke="#d4252c" stroke-width="3.5"/></symbol>
+<symbol id="s-tube" viewBox="0 0 64 64"><g transform="rotate(30 32 32)"><rect x="21" y="2" width="22" height="60" rx="11" fill="#fff"/><path d="M26 6v42a6 6 0 0 0 12 0V6" fill="#fff" stroke="#7a1027" stroke-width="3"/><path d="M26 30h12v18a6 6 0 0 1-12 0z" fill="#f8b69b"/><path d="M26 6v42a6 6 0 0 0 12 0V6M23 6h18" fill="none" stroke="#7a1027" stroke-width="3" stroke-linecap="round"/></g></symbol>
+<symbol id="s-star" viewBox="0 0 64 64"><path d="M32 2c3 18 12 27 30 30-18 3-27 12-30 30-3-18-12-27-30-30C20 29 29 20 32 2z" fill="#fff"/><path d="M32 9c2.5 14 9 20.5 23 23-14 2.5-20.5 9-23 23-2.5-14-9-20.5-23-23 14-2.5 20.5-9 23-23z" fill="#f8b69b" stroke="#7a1027" stroke-width="2.5" stroke-linejoin="round"/></symbol>
+<symbol id="s-mol" viewBox="0 0 64 64"><g stroke="#fff" stroke-width="12" stroke-linecap="round"><path d="M16 46 32 30 50 40M32 30 30 12"/></g><g stroke="#7a1027" stroke-width="3.5"><path d="M16 46 32 30 50 40M32 30 30 12"/></g><circle cx="32" cy="30" r="11" fill="#d4252c" stroke="#fff" stroke-width="3"/><circle cx="16" cy="46" r="8" fill="#c9caf8" stroke="#fff" stroke-width="3"/><circle cx="50" cy="40" r="8" fill="#c9caf8" stroke="#fff" stroke-width="3"/><circle cx="30" cy="12" r="7" fill="#f9cdd6" stroke="#fff" stroke-width="3"/></symbol>
+<symbol id="s-heart" viewBox="0 0 64 64"><path d="M32 58S4 40 4 21A14 14 0 0 1 32 14a14 14 0 0 1 28 7c0 19-28 37-28 37z" fill="#fff"/><path d="M32 52S9 37 9 22a10 10 0 0 1 23-6 10 10 0 0 1 23 6c0 15-23 30-23 30z" fill="#d4252c"/><path d="M18 22a6 6 0 0 1 6-6" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></symbol>
+</defs></svg>
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><use href="#s-flask"/></svg>ЕНГ·STEM</a>
+  <nav class="menu" aria-label="Разделы сайта"><a href="index.html">Главная</a><a href="rabota.html">Выпускная работа</a><a href="modul.html" aria-current="page">Учебный модуль</a><a href="kontrol.html">Самоконтроль</a><a href="issledovanie.html">Исследование</a></nav>
+</div></header>
+<div class="pagehead"><div class="wrap">
+  <div><p class="label">Интерактивные материалы</p><h1>Учебный модуль</h1><p>«Естественнонаучная грамотность и STEM-подход на уроках химии» · для обучающихся 1 курса колледжа</p></div>
+  <svg class="art" viewBox="0 0 420 250" aria-hidden="true">
+  <g transform="rotate(-4 260 130)"><rect x="150" y="40" width="210" height="150" rx="10" fill="#fff" stroke="#7a1027" stroke-width="3"/>
+  <rect x="215" y="28" width="80" height="24" fill="#d4252c" opacity=".85" transform="rotate(3 255 40)"/>
+  <text x="255" y="112" text-anchor="middle" style="font:600 30px Caveat,cursive;fill:#d4252c">нажимай</text>
+  <text x="255" y="146" text-anchor="middle" style="font:600 30px Caveat,cursive;fill:#7a1027">и исследуй!</text></g>
+  <use href="#s-atom" x="30" y="110" width="110" height="110" transform="rotate(0 85.0 165.0)"/><use href="#s-drop" x="345" y="5" width="60" height="60" transform="rotate(12 375.0 35.0)"/><use href="#s-mol" x="335" y="170" width="76" height="76" transform="rotate(-6 373.0 208.0)"/>
+</svg>
+</div><svg class="stk hide-m" style="left:2%;top:18%;width:30px;height:30px;transform:rotate(0deg)" aria-hidden="true"><use href="#s-star"/></svg><svg class="stk hide-m" style="left:46%;top:72%;width:30px;height:30px;transform:rotate(-10deg)" aria-hidden="true"><use href="#s-drop"/></svg></div>
+<div class="checker" aria-hidden="true"></div>
+<style>
+.panel{border:1px solid var(--line);border-top:5px solid var(--blue);border-radius:14px;padding:22px 24px;background:var(--bg);box-shadow:0 6px 24px #7a102714}
+.panel h3{color:var(--blue)}
+.hint{font-size:15px;color:var(--red);margin-bottom:14px}
+</style>
+
+
+
+<div class="wrap"><nav class="jump" aria-label="Материалы модуля">
+  <a href="#scheme">Схема ЕНГ</a><a href="#mindmap">Ментальная карта</a><a href="#ph">Шкала pH</a><a href="#glossary">Глоссарий</a><a href="#video">Видео</a><a href="kontrol.html">→ Проверить себя</a>
+</nav></div>
+
+<!-- 1. Интерактивная схема ЕНГ -->
+<style>
+.scheme{display:grid;gap:28px;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);align-items:start}
+@media(max-width:860px){.scheme{grid-template-columns:minmax(0,1fr)}}
+.comp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;position:relative}
+.comp button{min-height:100px;border:2px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink);font:600 17px/1.3 "Golos Text",Arial,sans-serif;padding:14px;text-align:start;cursor:pointer}
+.comp button small{display:block;font-weight:400;font-size:14px;color:var(--mute);margin-top:6px}
+.comp button[aria-pressed=true]{border-color:var(--blue);background:var(--blue);color:#fff}
+.comp button[aria-pressed=true] small{color:#d6e4f2}
+.core{grid-column:1/-1;text-align:center;padding:14px;border-radius:10px;background:var(--red);color:#fff;font-weight:600}
+.competences{display:grid;gap:10px;margin-top:14px}
+.competences details{border:1px solid var(--line);border-radius:8px;padding:12px 16px;background:var(--bg)}
+.competences summary{cursor:pointer;font-weight:600;min-height:28px}
+.competences p{margin:.6em 0 0}
+</style>
+<section id="scheme" style="padding-top:28px"><div class="wrap">
+  <h2>1. Интерактивная схема: из чего состоит естественнонаучная грамотность</h2>
+  <p class="lead">По методологии PISA-2025 в структуре ЕНГ выделяют четыре компонента. Нажмите на компонент, чтобы увидеть его содержание и роль ИТ.</p>
+  <div class="scheme">
+    <div class="comp" id="comp">
+      <div class="core">Естественнонаучная грамотность</div>
+    </div>
+    <div class="panel" id="compPanel" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<!-- 2. Ментальная карта -->
+<style>
+.map{display:grid;gap:24px;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);align-items:start}
+@media(max-width:900px){.map{grid-template-columns:minmax(0,1fr)}}
+#mm{width:100%;height:auto;display:block}
+#mm text{font-family:"Golos Text",Arial,sans-serif;pointer-events:none}
+#mm .node{cursor:pointer}
+#mm .node rect{fill:var(--bg);stroke:var(--blue);stroke-width:2}
+#mm .node text{fill:var(--ink);font-size:17px}
+#mm .node .n{fill:var(--red);font-weight:600}
+#mm .node.on rect{fill:var(--blue)}
+#mm .node.on text{fill:#fff}
+#mm .node:focus{outline:none}#mm .node:focus-visible rect{stroke:var(--red);stroke-width:4}
+#mm .edge{stroke:var(--line);stroke-width:2.5}
+#mm .cycle{fill:none;stroke:var(--red);stroke-width:1.5;stroke-dasharray:5 6}
+.tools{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px}
+.tools span{background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:3px 12px;font-size:14px}
+</style>
+<section id="mindmap" class="tint"><div class="wrap">
+  <h2>2. Ментальная карта: цикл учебного STEM-проекта «Качество воды»</h2>
+  <p class="lead">Проект проходит шесть этапов инженерного дизайн-процесса. На каждом этапе используются свои цифровые инструменты и развивается определённая компетенция ЕНГ.</p>
+  <p class="hint">Нажмите на этап на карте.</p>
+  <div class="map">
+    <svg id="mm" viewBox="0 0 720 540" role="group" aria-label="Ментальная карта этапов STEM-проекта"></svg>
+    <div class="panel" id="mmPanel" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<!-- 3. Шкала pH -->
+<style>
+.phbar{display:grid;grid-template-columns:repeat(15,minmax(0,1fr));border-radius:8px;overflow:hidden;position:relative}
+.phbar div{height:54px;display:grid;place-items:center;color:#fff;font-weight:600;font-size:15px;text-shadow:0 1px 2px #0006}
+.phmark{position:absolute;top:0;transform:translateX(-50%);transition:left .4s;text-align:center;font-size:14px;font-weight:600;color:var(--ink);white-space:nowrap}
+.phmark::after{content:"";display:block;margin:2px auto 0;width:0;height:0;border:8px solid transparent;border-top-color:var(--ink)}
+.phwrap{position:relative;padding-top:46px}
+.phlegend{display:flex;justify-content:space-between;font-size:14px;color:var(--mute);margin-top:6px}
+.subs{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}
+.subs button{min-height:44px;border:1px solid var(--line);border-radius:99px;background:var(--bg);color:var(--ink);font:15px "Golos Text",Arial,sans-serif;padding:8px 16px;cursor:pointer}
+.subs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+</style>
+<section id="ph"><div class="wrap">
+  <h2>3. Интерактивная шкала pH</h2>
+  <p class="lead">Справочный тренажёр к этапу «Исследование»: перед измерением pH воды цифровым датчиком полезно знать, где на шкале находятся знакомые вещества.</p>
+  <div class="subs" id="subs" aria-label="Выберите вещество"></div>
+  <div class="phwrap">
+    <span class="phmark" id="phmark" style="left:50%">чистая вода</span><div class="phbar" id="phbar"></div>
+    <div class="phlegend"><span>кислая среда</span><span>нейтральная</span><span>щелочная среда</span></div>
+  </div>
+  <div class="panel" id="phPanel" style="margin-top:22px" aria-live="polite"></div>
+  <p class="small" style="margin-top:12px">Значения pH приблизительные, типичные для учебных справочников; у реальных образцов они различаются.</p>
+</div></section>
+
+<!-- 4. Глоссарий -->
+<style>
+.gsearch{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:20px}
+.gsearch input{flex:1 1 280px;font:16px "Golos Text",Arial,sans-serif;padding:12px 14px;border:2px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);min-height:48px}
+.gsearch input:focus{border-color:var(--blue)}
+.glist{display:grid;gap:0 14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.glist dl{margin:0 0 12px;padding:16px 18px;border-radius:12px;background:var(--bg);border:1px solid var(--line)}
+.glist dt{font-weight:600;color:var(--blue)}
+.glist dd{margin:4px 0 0}
+mark{background:light-dark(#ffe3e5,#5a1a1f);color:inherit;border-radius:3px}
+</style>
+<section id="glossary" class="tint"><div class="wrap">
+  <h2>4. Глоссарий</h2>
+  <p class="lead">Ключевые термины модуля. Начните вводить слово, и список отфильтруется.</p>
+  <div class="gsearch"><input id="q" type="search" placeholder="Поиск термина, например «STEM» или «знание»" aria-label="Поиск по глоссарию"><span class="small" id="gcount"></span></div>
+  <div class="glist" id="glist"></div>
+</div></section>
+<section id="video"><div class="wrap">
+  <div class="sechead"><h2>5. Видеоурок: коррозия металла</h2><p class="lead">Посмотрите видео перед кейсом «Ржавый каркас» на странице «Самоконтроль»: в нём разобраны причины коррозии и способы удаления ржавчины.</p></div>
+  <div style="max-width:820px">
+    <div class="embed video"><iframe src="https://www.youtube-nocookie.com/embed/2GrM0WreOxE" title="Коррозия металла. Химия – Просто" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+    <p class="embed-alt"><span>«Коррозия металла», канал «Химия – Просто»</span><a href="https://www.youtube.com/watch?v=2GrM0WreOxE" target="_blank" rel="noopener">Если видео не загрузилось, смотреть на YouTube →</a></p>
+  </div>
+</div></section>
+
+
+
+
+<script>
+{
+/* ---------- 1. Схема ЕНГ ---------- */
+const comps=[
+ {k:'Компетентностный',s:'ядро ЕНГ',t:'Компетентностный компонент',d:'Образует ядро естественнонаучной грамотности: три взаимосвязанные компетенции, которые проверяются в заданиях PISA.',it:'Симуляции и виртуальные лаборатории для объяснения явлений; цифровые датчики и электронные таблицы для исследования и анализа данных.',c:[
+  ['Научно объяснять явления','Применять знания, чтобы объяснить явление и сделать прогноз.','Объяснить, почему индикатор меняет цвет в растворе кислоты; почему стальной каркас у дороги ржавеет быстрее.'],
+  ['Планировать и оценивать исследования, интерпретировать данные','Описывать и планировать опыт, выделять переменные, анализировать данные и делать выводы.','Спланировать опыт, измерить pH воды цифровым датчиком и интерпретировать результаты в таблице.'],
+  ['Искать, оценивать и использовать научную информацию','Находить источники, проверять их достоверность и использовать для решения.','Проверить достоверность данных о качестве воды из разных источников; критически оценить ответ ИИ.']]},
+ {k:'Содержательный',s:'типы знания',t:'Содержательный компонент',d:'Отражает три типа знания: содержательное (факты, понятия, теории), процедурное (методы исследования, контроль переменных, оценка погрешности) и эпистемическое (как устроено научное знание, роль гипотезы и доказательства).',it:'Виртуальные лаборатории, 3D-модели молекул, базы данных PubChem и PDB, электронные справочники.'},
+ {k:'Контекстный',s:'ситуации применения',t:'Контекстный компонент',d:'Задания строятся на материале пяти контекстов: здоровье, природные ресурсы, окружающая среда, опасности и риски, наука и технологии. Каждый рассматривается на личном, местном или глобальном уровне. В колледже добавляется профессиональный контекст.',it:'Открытые данные, реальные кейсы, карты и сервисы экологического мониторинга.'},
+ {k:'Личностный',s:'ценности и интерес',t:'Личностный (аксиологический) компонент',d:'Интерес к науке, ценностное отношение к научному познанию, природе и здоровью, осознание ответственности за последствия применения научных достижений.',it:'Учебные проекты, цифровое портфолио, презентации результатов, рефлексивные онлайн-опросы.'}];
+const compBox=document.getElementById('comp'),compPanel=document.getElementById('compPanel');
+compBox.insertAdjacentHTML('beforeend',comps.map((c,i)=>`<button type="button" data-i="${i}" aria-pressed="false">${c.k}<small>${c.s}</small></button>`).join(''));
+const showComp=i=>{const c=comps[i];
+ compBox.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.i==i));
+ compPanel.innerHTML=`<h3>${c.t}</h3><p>${c.d}</p><p><b>Роль ИТ:</b> ${c.it}</p>`+(c.c?`<div class="competences">${c.c.map((x,j)=>`<details${j?'':' open'}><summary>${j+1}. ${x[0]}</summary><p>${x[1]}</p><p><b>Пример из химии:</b> ${x[2]}</p></details>`).join('')}</div>`:'');};
+compBox.addEventListener('click',e=>{const b=e.target.closest('button');if(b)showComp(+b.dataset.i)});
+showComp(0);
+
+/* ---------- 2. Ментальная карта ---------- */
+const stages=[
+ {n:'Постановка проблемы',a:'Обучающиеся формулируют вопрос: можно ли доверять данным о качестве воды в нашем водоёме? Ищут сведения и открытые данные.',tools:['поисковые системы','открытые данные','облачные доски'],k:'Искать, оценивать и использовать научную информацию'},
+ {n:'Исследование',a:'Измеряют pH и электропроводность воды цифровыми датчиками, моделируют процессы в симуляциях, фиксируют данные.',tools:['датчики pH','датчики электропроводности','симуляции PhET'],k:'Планировать исследование и интерпретировать данные'},
+ {n:'Проектирование',a:'Предлагают и сравнивают варианты модели фильтра, выбирают оптимальный, обсуждают его в группе.',tools:['3D-модели','облачные документы','Tinkercad'],k:'Научно объяснять явления'},
+ {n:'Прототип',a:'Собирают модель фильтра, при необходимости с электронной частью для контроля показателей.',tools:['Tinkercad','Arduino'],k:'Научно объяснять явления'},
+ {n:'Испытание и улучшение',a:'Сравнивают показатели воды до и после фильтрации, строят графики, дорабатывают прототип и при необходимости повторяют цикл.',tools:['электронные таблицы','графики','GeoGebra'],k:'Интерпретировать данные и делать выводы'},
+ {n:'Презентация и рефлексия',a:'Представляют результаты, аргументируют решение, оценивают свой вклад и затруднения.',tools:['презентация','цифровое портфолио','онлайн-опрос'],k:'Аргументация и рефлексия (личностный компонент)'}];
+const svg=document.getElementById('mm'),ns='http://www.w3.org/2000/svg',cx=360,cy=270,R=200,W=190,H=66;
+const pos=stages.map((s,i)=>{const a=-Math.PI/2+i*Math.PI/3;return[cx+R*1.12*Math.cos(a),cy+R*Math.sin(a)]});
+const wrapTxt=t=>{const w=t.split(' ');if(t.length<15)return[t];let a='',i=0;while(i<w.length&&(a+w[i]).length<14){a+=(a?' ':'')+w[i];i++}return[a,w.slice(i).join(' ')]};
+let h=`<path class="cycle" d="${pos.map((p,i)=>(i?'L':'M')+p[0].toFixed(0)+' '+p[1].toFixed(0)).join(' ')}Z"/>`;
+h+=pos.map(p=>`<line class="edge" x1="${cx}" y1="${cy}" x2="${p[0]}" y2="${p[1]}"/>`).join('');
+h+=`<circle cx="${cx}" cy="${cy}" r="78" fill="var(--red)"/><text x="${cx}" y="${cy-8}" text-anchor="middle" fill="#fff" style="font-size:19px;font-weight:600">STEM-проект</text><text x="${cx}" y="${cy+18}" text-anchor="middle" fill="#fff" style="font-size:16px">«Качество воды»</text>`;
+h+=stages.map((s,i)=>{const[x,y]=pos[i],l=wrapTxt(s.n);return `<g class="node" data-i="${i}" tabindex="0" role="button" aria-label="Этап ${i+1}: ${s.n}"><rect x="${x-W/2}" y="${y-H/2}" width="${W}" height="${H}" rx="12"/><text class="n" x="${x-W/2+14}" y="${y+7}" style="font-size:22px">${i+1}</text>${l.map((t,j)=>`<text x="${x-W/2+40}" y="${y+6+(j-(l.length-1)/2)*20}">${t}</text>`).join('')}</g>`}).join('');
+svg.innerHTML=h;
+const mmPanel=document.getElementById('mmPanel');
+const showStage=i=>{const s=stages[i];svg.querySelectorAll('.node').forEach(g=>g.classList.toggle('on',g.dataset.i==i));
+ mmPanel.innerHTML=`<h3>Этап ${i+1}. ${s.n}</h3><p>${s.a}</p><b>Цифровые инструменты</b><div class="tools">${s.tools.map(t=>`<span>${t}</span>`).join('')}</div><p style="margin:0"><b>Развивается:</b> ${s.k}</p>`;};
+svg.addEventListener('click',e=>{const g=e.target.closest('.node');if(g)showStage(+g.dataset.i)});
+svg.addEventListener('keydown',e=>{const g=e.target.closest('.node');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();showStage(+g.dataset.i)}});
+showStage(0);
+
+/* ---------- 3. Шкала pH ---------- */
+const colors=['#d7191c','#e8432b','#f26b2f','#f99a35','#fcc23d','#e2d43c','#a6d24a','#5cb85c','#3aa98a','#2b9bb3','#2c7fc1','#3361b8','#4a47a8','#5b3a96','#6a2c82'];
+const bar=document.getElementById('phbar');
+bar.insertAdjacentHTML('beforeend',colors.map((c,i)=>`<div style="background:${c}">${i}</div>`).join(''));
+const subs=[
+ ['Лимонный сок',2.2,'Содержит лимонную кислоту. Кислая среда: синий лакмус краснеет.'],
+ ['Столовый уксус',2.9,'Раствор уксусной кислоты. Растворяет накипь (карбонат кальция) с выделением CO₂.'],
+ ['Газированная вода',4.0,'Растворённый CO₂ образует слабую угольную кислоту.'],
+ ['Дождевая вода',5.6,'Слабокислая из-за растворённого CO₂ из воздуха; кислотные дожди имеют pH ниже 5,6.'],
+ ['Чистая вода',7.0,'Нейтральная среда: концентрации ионов H⁺ и OH⁻ равны.'],
+ ['Водопроводная вода',7.5,'Обычно близка к нейтральной; по нормам допустимый диапазон примерно 6–9.'],
+ ['Морская вода',8.1,'Слабощелочная из-за растворённых солей, в частности карбонатов.'],
+ ['Раствор питьевой соды',8.3,'Гидрокарбонат натрия даёт слабощелочную среду.'],
+ ['Мыльный раствор',10.0,'Щелочная среда; фенолфталеин окрашивается в малиновый цвет.'],
+ ['Нашатырный спирт',11.5,'Водный раствор аммиака — щелочь средней силы.'],
+ ['Средство для прочистки труб',13.5,'Содержит гидроксид натрия — сильная щёлочь, разъедает кожу. Работать только в перчатках!']];
+const sb=document.getElementById('subs'),mark=document.getElementById('phmark'),php=document.getElementById('phPanel');
+sb.innerHTML=subs.map((s,i)=>`<button type="button" data-i="${i}" aria-pressed="false">${s[0]}</button>`).join('');
+const env=p=>p<6.5?'кислая':p>7.5?'щелочная':'нейтральная';
+const showPh=i=>{const s=subs[i];sb.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.i==i));
+ mark.style.left=((s[1]+.5)/15*100)+'%';mark.textContent=s[0];
+ php.innerHTML=`<h3>${s[0]}: pH ≈ ${String(s[1]).replace('.',',')}</h3><p style="margin:0">Среда ${env(s[1])}. ${s[2]}</p>`;};
+sb.addEventListener('click',e=>{const b=e.target.closest('button');if(b)showPh(+b.dataset.i)});
+showPh(4);
+
+/* ---------- 4. Глоссарий ---------- */
+const G=[
+ ['Агентность','Способность обучающегося действовать как активный субъект: ставить цели, принимать решения на основе научных знаний и отвечать за них. В PISA-2025 связана с готовностью применять науку в жизни.'],
+ ['Аргументация','Обоснование вывода или решения научными данными и логическими рассуждениями с учётом альтернативных точек зрения.'],
+ ['Визуализация','Представление данных, процессов и моделей в наглядной форме (графики, схемы, 3D-модели, анимации), которое помогает увидеть ненаблюдаемые явления.'],
+ ['Виртуальная лаборатория','Программная среда, имитирующая проведение эксперимента; позволяет безопасно повторять опыт и менять условия (например, симуляции PhET).'],
+ ['Вычислительное мышление','Умение формулировать задачу так, чтобы её можно было решить с помощью алгоритма и компьютера: разбивать на части, находить закономерности, абстрагироваться от лишнего.'],
+ ['Дидактические возможности ИТ','Свойства информационных технологий, которые используются для достижения учебных целей: наглядность, интерактивность, мгновенная обратная связь, работа с реальными данными.'],
+ ['Естественнонаучная грамотность (ЕНГ)','Интегративное личностное качество, проявляющееся в способности и готовности применять химические и другие естественнонаучные знания для объяснения явлений, проведения исследования, интерпретации данных и принятия обоснованных решений в личных, социальных и профессиональных ситуациях.'],
+ ['Знание процедурное','Знание методов научного исследования: планирования эксперимента, контроля переменных, измерения и оценки погрешности.'],
+ ['Знание содержательное','Факты, понятия, законы и теории естественных наук.'],
+ ['Знание эпистемическое','Понимание того, как строится и обосновывается научное знание: роль гипотезы, модели, доказательства и проверки.'],
+ ['Инженерный дизайн-процесс','Циклический алгоритм решения открытой практической задачи: проблема → идеи → план → прототип → испытание → доработка. Неудачный результат запускает новый виток цикла.'],
+ ['Интеграция STEM','Объединение содержания и методов естественных наук, технологий, инженерии и математики при решении одной практической задачи.'],
+ ['Искусственный интеллект в обучении','Цифровые сервисы, генерирующие тексты, объяснения и решения; требуют критической проверки ответов и соблюдения академической честности.'],
+ ['Когнитивная перегрузка','Состояние, при котором объём и сложность информации превышают возможности рабочей памяти; один из рисков избыточного использования цифровых средств.'],
+ ['Контекстное задание','Задание, построенное на реальной жизненной или профессиональной ситуации (стимуле), включающее несколько вопросов на разные компетенции ЕНГ.'],
+ ['Критериальное оценивание','Оценивание по заранее известным обучающимся критериям и дескрипторам уровней выполнения.'],
+ ['Метаанализ','Статистическое обобщение результатов многих независимых исследований для получения более надёжного вывода.'],
+ ['Моделирование','Построение и исследование моделей объектов и процессов (физических, математических, компьютерных) для их объяснения и прогноза.'],
+ ['Научно-инженерные практики','Виды деятельности учёных и инженеров, которые осваивают обучающиеся: постановка вопросов, моделирование, планирование исследований, анализ данных, аргументация.'],
+ ['Педагогический эксперимент','Метод исследования, при котором вносятся изменения в учебный процесс и проверяется их влияние на результаты обучения.'],
+ ['Портфолио цифровое','Электронная подборка работ обучающегося, отражающая его продвижение и достижения.'],
+ ['Проектная деятельность','Самостоятельная (чаще групповая) деятельность обучающихся по решению проблемы, завершающаяся созданием продукта и его презентацией.'],
+ ['Профессиональная направленность','Связь учебного содержания химии с будущей профессией обучающихся колледжа.'],
+ ['Риски использования ИТ','Возможные негативные последствия применения цифровых средств: когнитивная перегрузка, подмена реального эксперимента виртуальным, некритичное отношение к ответам ИИ.'],
+ ['Симуляция','Интерактивная компьютерная модель явления, в которой можно менять параметры и наблюдать результат.'],
+ ['Функциональная грамотность','Способность использовать знания и умения для решения жизненных задач; естественнонаучная грамотность — один из её компонентов.'],
+ ['Цифровой датчик','Измерительное устройство (pH, температуры, электропроводности и др.), передающее данные на компьютер для обработки.'],
+ ['PISA','Международная программа оценки образовательных достижений учащихся (ОЭСР); оценивает способность применять знания в жизненных ситуациях.'],
+ ['STEM-подход','Образовательный подход, интегрирующий естественные науки (Science), технологии (Technology), инженерию (Engineering) и математику (Mathematics) при решении практико-ориентированных задач.'],
+ ['TPACK','Модель знаний педагога, объединяющая технологическое, педагогическое и предметное знание для эффективного использования ИТ в обучении.']];
+const gl=document.getElementById('glist'),q=document.getElementById('q'),gc=document.getElementById('gcount');
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const hl=(t,s)=>{if(!s)return t;const i=t.toLowerCase().indexOf(s);return i<0?t:t.slice(0,i)+'<mark>'+t.slice(i,i+s.length)+'</mark>'+t.slice(i+s.length)};
+const drawG=()=>{const s=esc(q.value.trim().toLowerCase());const f=G.filter(g=>!s||(g[0]+' '+g[1]).toLowerCase().includes(s));
+ gl.innerHTML=f.length?f.map(g=>`<dl><dt>${hl(g[0],s)}</dt><dd>${hl(g[1],s)}</dd></dl>`).join(''):'<p>Ничего не найдено. Попробуйте другое слово.</p>';
+ gc.textContent=`Терминов: ${f.length} из ${G.length}`;};
+q.addEventListener('input',drawG);drawG();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+
+<div class="checker" aria-hidden="true"></div>
+<footer><div class="wrap"><a class="logo" href="index.html"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><use href="#s-flask"/></svg>ЕНГ·STEM</a><span>© 2026 Марченко В. В. · БГПУ имени Максима Танка · «Основы информационных технологий»</span><span>Почта: <a href="mailto:Maririna00@inbox.ru">Maririna00@inbox.ru</a> · <a href="index.html#contacts">Контакты</a></span></div></footer>
+<script src="lightbox.js"></script>
+</body>
+</html>

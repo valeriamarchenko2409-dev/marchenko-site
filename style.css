@@ -1,0 +1,103 @@
+/* «Конфетный» стиль: крем в клетку, вишня, клубничный красный, розовый, лаванда; фестоны, наклейки, рукописные подписи */
+:root{color-scheme:light;
+--cherry:#7a1027;--red:#d4252c;--pink:#f9cdd6;--pink2:#f4b3c2;--lav:#c9caf8;--peach:#f8b69b;--cream:#fffaf2;
+--bg:#fffaf2;--ink:#4d0c1c;--mute:#87505c;--line:#efd3d8;--soft:#fbeee9;--tint:#fde6ea;--rose:#fde6ea;
+--blue:#7a1027;--band:#7a1027;--ok:#2e7d4f;--sand:#fbeee9;--sky:#fde6ea;
+--grid:linear-gradient(#f3dce0 1px,transparent 1px) 0 0/28px 28px,linear-gradient(90deg,#f3dce0 1px,transparent 1px) 0 0/28px 28px,#fffaf2;
+--serif:Prata,Georgia,"Times New Roman",serif;--sans:"Golos Text","Segoe UI",Arial,sans-serif;--hand:Caveat,"Comic Sans MS",cursive;--logo:Unbounded,"Arial Black",sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:96px;background:var(--cherry)}
+body{margin:0 auto;max-width:1320px;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);overflow-x:clip;box-shadow:0 0 0 1px #0002}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.12;margin:0 0 .5em;color:var(--cherry);text-wrap:balance}
+h1{font-size:clamp(30px,4vw,44px)}h2{font-size:clamp(24px,2.8vw,32px)}h3{font-size:19px;line-height:1.25}
+p{margin:0 0 1em;max-width:68ch}
+a{color:var(--red)}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+section{padding:44px 0;position:relative}
+section.tint{background:var(--pink)}
+.lead{font-size:16.5px;color:var(--mute);max-width:60ch}
+.small{font-size:14px;color:var(--mute)}
+.label{font:500 13px/1.4 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--cherry);margin:0 0 10px}
+.hand{font:600 24px/1.1 var(--hand);color:var(--red)}
+.sechead{margin-bottom:20px}
+.sechead .lead{margin:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* Шапка: розовая полоса с фестонами */
+header.top{position:sticky;top:0;z-index:20;background:var(--pink)}
+header.top::after{content:"";position:absolute;left:0;right:0;bottom:-14px;height:14px;background:radial-gradient(circle at 50% 0,var(--pink) 13.5px,#0000 14px) 0 0/28px 14px repeat-x}
+header.top .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px;padding-block:8px 4px}
+.logo{font:700 19px var(--logo);color:var(--cherry);text-decoration:none;letter-spacing:-.01em;display:flex;align-items:center;gap:8px}
+.logo svg{flex:none}
+nav.menu{display:flex;gap:2px;overflow-x:auto;margin-inline-start:auto}
+nav.menu a{flex:none;color:var(--cherry);text-decoration:none;padding:8px 13px;border-radius:99px;font:500 15px var(--sans)}
+nav.menu a:hover{background:#fff8}
+nav.menu a[aria-current]{background:var(--cherry);color:#fff}
+
+/* Шапка внутренней страницы: клетчатая бумага, наклейки */
+.pagehead{background:var(--grid);position:relative;overflow:hidden}
+.pagehead .wrap{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:20px;align-items:center;padding-block:26px 30px}
+@media(max-width:760px){.pagehead .wrap{grid-template-columns:minmax(0,1fr)}.pagehead .art{display:none}}
+.pagehead h1{margin-bottom:.3em}
+.pagehead p{font-size:16.5px;color:var(--mute);margin:0}
+.pagehead .art{width:100%;height:auto;display:block;max-height:170px}
+
+/* Полоса-шахматка и полоски */
+.checker{height:16px;background:conic-gradient(var(--cherry) 25%,var(--pink2) 0 50%,var(--cherry) 0 75%,var(--pink2) 0) 0 0/16px 16px}
+.stripes{background:repeating-linear-gradient(90deg,var(--pink) 0 22px,#fff6f6 22px 44px)}
+.rings{display:flex;justify-content:space-around;gap:6px;position:absolute;left:18px;right:18px;top:-15px}
+.rings i{width:30px;height:30px;border-radius:50%;background:var(--red);flex:none}
+@media(max-width:600px){.rings i:nth-child(n+9){display:none}}
+
+/* Навигация по разделам */
+.jump{display:flex;gap:8px;overflow-x:auto;padding:14px 0 0}
+.jump a{flex:none;padding:7px 15px;border:1.5px solid var(--cherry);border-radius:99px;text-decoration:none;color:var(--cherry);font:500 14px var(--sans);background:var(--bg)}
+.jump a:hover{background:var(--cherry);color:#fff}
+
+/* Кнопки и карточки */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:9px 20px;border-radius:8px;border:2px solid var(--cherry);background:var(--cherry);color:#fff;font:500 15px var(--sans);text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--red);border-color:var(--red)}
+.btn.ghost{background:var(--lav);border-color:var(--lav);color:var(--cherry)}
+.btn.ghost:hover{background:#b5b7f3}
+.btn:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.card{border:2px solid var(--cherry);border-radius:16px;padding:20px;background:var(--bg)}
+.card h3{margin-bottom:.35em}
+.tag{display:inline-block;font:500 12px/1.4 var(--sans);letter-spacing:.04em;text-transform:uppercase;padding:4px 11px;border-radius:99px;background:var(--pink);color:var(--cherry);margin:0 6px 6px 0}
+.ico{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--pink);margin-bottom:14px}
+.ico svg{width:30px;height:30px}
+
+/* Наклейки */
+.stk{position:absolute;pointer-events:none;filter:drop-shadow(0 3px 3px #7a102733);z-index:1}
+@media(max-width:700px){.stk.hide-m{display:none}}
+
+/* Фестончатая карточка */
+.scallop{background:var(--cream);padding:48px 40px;
+ -webkit-mask:radial-gradient(20px,#000 98%,#0000) 0 0/40px 40px round,linear-gradient(#000 0 0) 50%/calc(100% - 40px) calc(100% - 40px) no-repeat;
+ mask:radial-gradient(20px,#000 98%,#0000) 0 0/40px 40px round,linear-gradient(#000 0 0) 50%/calc(100% - 40px) calc(100% - 40px) no-repeat}
+@media(max-width:600px){.scallop{padding:52px 24px}}
+
+footer{background:var(--cherry);color:#f9cdd6;padding:30px 0 34px;font-size:15px}
+footer a{color:#fff}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px}
+footer .logo{color:#fff;font-size:18px}
+
+table{border-collapse:collapse}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0!important;padding:3px 0!important;padding-inline-start:8em!important;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute);font-weight:400}.stack td:empty{display:none}}
+
+/* Увеличение по щелчку */
+[data-zoom]{cursor:zoom-in}
+.lb{position:fixed;inset:0;z-index:100;background:#2a0710ee;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:56px 16px 20px}
+.lb[hidden]{display:none}
+.lb-in{width:100%;max-width:1400px;max-height:calc(100vh - 120px);display:flex;justify-content:center;align-items:center;cursor:zoom-out}
+.lb-in img,.lb-in svg{max-width:100%;max-height:calc(100vh - 120px);width:auto;height:auto;display:block;border-radius:8px;background:#fff;cursor:default}
+.lb-in svg{width:min(1100px,100%,calc((100vh - 120px)*1.6));height:auto;flex:none}
+.lb-cap{color:#f9cdd6;margin:12px 0 0;font-size:15px;text-align:center;max-width:80ch}
+.lb-x{position:absolute;top:10px;right:14px;width:46px;height:46px;border-radius:50%;border:0;background:#fff;color:var(--cherry);font-size:28px;line-height:1;cursor:pointer}
+.zoomhint{font-size:13px;color:var(--mute);margin:6px 0 0}
+/* Встроенные видео и задания */
+.embed{position:relative;border:2px solid var(--cherry);border-radius:16px;overflow:hidden;background:#fff}
+.embed iframe{display:block;width:100%;border:0}
+.embed.video iframe{aspect-ratio:16/9;height:auto}
+.embed.app iframe{height:560px}
+.embed-alt{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin-top:10px;font-size:15px}
